@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BuildForce PC</title>
+
+<style>
+    *{
+        margin:0;
+        padding:0;
+        box-sizing:border-box;
+        font-family: Arial, sans-serif;
+    }
+
+    body{
+        background:#0d1117;
+        color:white;
+    }
+
+    header{
+        background:linear-gradient(90deg,#00b4ff,#6a00ff);
+        text-align:center;
+        padding:40px 20px;
+    }
+
+    header h1{
+        font-size:3rem;
+    }
+
+    header p{
+        margin-top:10px;
+        font-size:1.2rem;
+    }
+
+    .galeria{
+        padding:50px 10%;
+    }
+
+    .galeria h2{
+        text-align:center;
+        margin-bottom:30px;
+    }
+
+    .imagenes{
+        display:grid;
+        grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+        gap:20px;
+    }
+
+    .imagenes img{
+        width:100%;
+        height:250px;
+        object-fit:cover;
+        border-radius:12px;
+        transition:0.3s;
+    }
+
+    .imagenes img:hover{
+        transform:scale(1.05);
+    }
+
+    .contacto{
+        background:#161b22;
+        padding:50px 20px;
+        text-align:center;
+    }
+
+    .contacto h2{
+        margin-bottom:20px;
+    }
+
+    .redes{
+        font-size:1.2rem;
+        line-height:2;
+    }
+
+    footer{
+        text-align:center;
+        padding:20px;
+        background:#0b0f14;
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <h1>BUILDFORCE PC</h1>
+    <p>Armado y reparacion de PC Gaming de alto rendimiento</p>
+</header>
+
+<section class="galeria">
+    <h2>PC Gaming</h2>
+
+    <div class="imagenes">
+        <img src="https://images.unsplash.com/photo-1587202372775-e229f172b9d7?w=1200" alt="PC Gaming">
+        <img src="https://images.unsplash.com/photo-1593640408182-31c70c8268f5?w=1200" alt="Setup Gamer">
+        <img src="https://images.unsplash.com/photo-1545239351-1141bd82e8a6?w=1200" alt="Computadora Gaming">
+    </div>
+</section>
+
+<section class="contacto">
+    <h2>Contacto</h2>
+
+    <div class="redes">
+        <p><strong>Instagram:</strong> @buildforce_pc</p>
+
+    <p><strong>WhatsApp:</strong> 11 3272-1778</p>
+
+    <a class="boton" href="https://wa.me/541132721778" target="_blank">
+        Contactar por WhatsApp
+    </a>
+</section>
+
+<footer>
+    <p>© 2026 BuildForce PC - Todos los derechos reservados</p>
+</footer>
+
+</body>
+</html>
